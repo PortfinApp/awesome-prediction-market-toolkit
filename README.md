@@ -272,13 +272,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 <a name="wallet--trader-analytics"></a>
 
 ## 🔍 Wallet & Trader Analytics
-- **[Portfin](https://portfin.app)**: Free, read-only portfolio tracker for iOS and Android. Tracks Polymarket positions alongside stocks, ETFs, crypto, and Hyperliquid perpetual futures. No registration required.
-  Local-first; wallet and prediction market data is fetched via Portfin's servers. Uses Firebase and AppsFlyer SDKs.
-  - **Best for:** tracking personal Polymarket positions alongside other investments in one app.
-  - **Team:** Digital CR Inc.
-  - **Pricing:** free.
-  - **Phase:** live.
-  - **Added:** Nov 2026 · **Reviewed:** Nov 2026
+
    
 - **[Polysights](https://www.polysights.xyz/)**: Analytics-and-execution platform for Polymarket covering market discovery and insider-wallet detection.
   Includes a trading terminal with API/CLI access.
@@ -395,6 +389,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** free account; plans $4.99 / $14.99 / $39.99 a month; fill feed $0.01 per wallet per hour.
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
+
+- **[Portfin](https://portfin.app)**: Free, read-only portfolio tracker for iOS and Android. Tracks Polymarket positions alongside stocks, ETFs, crypto, and Hyperliquid perpetual futures. No registration required.
+  Local-first; wallet and prediction market data is fetched via Portfin's servers. Uses Firebase and AppsFlyer SDKs.
+  - **Best for:** tracking personal Polymarket positions alongside other investments in one app.
+  - **Team:** Digital CR Inc.
+  - **Pricing:** free.
+  - **Phase:** live.
+  - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
 [↑ Back to top](#top)
 
