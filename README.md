@@ -272,7 +272,8 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 <a name="wallet--trader-analytics"></a>
 
 ## 🔍 Wallet & Trader Analytics
-- **[Portfin](https://portfin.app)**: Free, privacy-first portfolio tracker for iOS and Android. Tracks personal Polymarket positions alongside stocks, ETFs, crypto, and Hyperliquid perpetual futures. Read-only, with no trading or registration required. User data stays on the device.
+- **[Portfin](https://portfin.app)**: Free, read-only portfolio tracker for iOS and Android. Tracks Polymarket positions alongside stocks, ETFs, crypto, and Hyperliquid perpetual futures. No registration required.
+  Local-first; wallet and prediction market data is fetched via Portfin's servers. Uses Firebase and AppsFlyer SDKs.
   - **Best for:** tracking personal Polymarket positions alongside other investments in one app.
   - **Team:** Digital CR Inc.
   - **Pricing:** free.
